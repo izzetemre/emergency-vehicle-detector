@@ -21,12 +21,13 @@ The app shows what the plugin detects, its size and license before it downloads 
 | File | Size | |
 |---|---|---|
 | `plugin.json` | | Plugin manifest |
-| `model.tflite` | 10.6 MB | SHA-256 `ecec4fc17717c877…` |
+| `model.tflite` | 10.6 MB | SHA-256 `816821ae35fc3fc8…` |
 
 ## Notes
 
 - Preview release. It has not been tested for long periods on real devices; accuracy on your camera may differ.
 - Trained mostly on European and North American vehicles. Vehicles with unusual liveries in your country may be missed; country-specific versions may follow.
+- Version 0.2.0 finds police sedans much better than 0.1.0; distant or partly hidden vehicles are still often missed.
 - Not a safety device.
 - The model is an Ultralytics YOLO model, licensed under AGPL-3.0.
 

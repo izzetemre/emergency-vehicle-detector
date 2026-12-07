@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "id": "themachine.emergency-vehicles",
   "name": "Emergency vehicles",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "TheMachine",
   "type": "image",
   "model": {
     "file": "model.tflite",
-    "sha256": "ecec4fc17717c877f781ea6096c52084e3cc5b3d08d7d36e6d52f962009c8d5a",
+    "sha256": "816821ae35fc3fc87101410579e364af00656342f7962e47801c39fe97d059a9",
     "sizeBytes": 10611540
   },
   "input": {
